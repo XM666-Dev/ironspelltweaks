@@ -4,7 +4,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "DamageMixin",
-    "ManaMixin"
+    "ManaMixin",
+    "SpellMixin"
   ],
   "injectors": {
     "defaultRequire": 1
