@@ -1,25 +1,9 @@
+# IronSpellTweaks
 
-Installation information
-=======
+Minecraft 1.21.1 / NeoForge 的铁魔法微调模组。首次运行世界后，在世界目录的 `serverconfig/ironspelltweaks-server.toml` 中设置以下开关（均默认为 `true`）：
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+- `allSpellsLearned`：所有法术视为已学习。
+- `infiniteMana`：无限法力，并跳过法力写入与相关 NBT 保存。
+- `preventDamageCastCancel`：受到伤害时不打断施法。
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+将开关设为 `false` 即恢复对应的原版铁魔法行为。更改配置后重新进入世界。
