@@ -1,15 +1,15 @@
 package com.xm666.ironspelltweaks;
 
-import net.neoforged.neoforge.common.ModConfigSpec;
+import net.minecraftforge.common.ForgeConfigSpec;
 
 public final class TweaksConfig {
-    public static final ModConfigSpec SPEC;
-    public static final ModConfigSpec.BooleanValue ALL_SPELLS_LEARNED;
-    public static final ModConfigSpec.BooleanValue INFINITE_MANA;
-    public static final ModConfigSpec.BooleanValue PREVENT_DAMAGE_CAST_CANCEL;
+    public static final ForgeConfigSpec SPEC;
+    public static final ForgeConfigSpec.BooleanValue ALL_SPELLS_LEARNED;
+    public static final ForgeConfigSpec.BooleanValue INFINITE_MANA;
+    public static final ForgeConfigSpec.BooleanValue PREVENT_DAMAGE_CAST_CANCEL;
 
     static {
-        ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
+        ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
         ALL_SPELLS_LEARNED = builder
                 .comment("Treat all spells as learned.")
                 .define("allSpellsLearned", true);

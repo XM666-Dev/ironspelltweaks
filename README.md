@@ -1,6 +1,6 @@
 # IronSpellTweaks
 
-Minecraft 1.21.1 / NeoForge 的铁魔法微调模组。首次运行世界后，在世界目录的 `serverconfig/ironspelltweaks-server.toml` 中设置以下开关（均默认为 `true`）：
+Minecraft 1.20.1 / Forge 的铁魔法微调模组。首次运行世界后，在世界目录的 `serverconfig/ironspelltweaks-server.toml` 中设置以下开关（均默认为 `true`）：
 
 - `allSpellsLearned`：所有法术视为已学习。
 - `infiniteMana`：无限法力，并跳过法力写入与相关 NBT 保存。
