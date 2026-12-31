@@ -4,11 +4,12 @@ import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.xm666.ironspelltweaks.TweaksConfig;
+import io.redspace.ironsspellbooks.api.magic.MagicData;
 import net.minecraft.nbt.CompoundTag;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-@Mixin(targets = "io.redspace.ironsspellbooks.api.magic.MagicData", remap = false)
+@Mixin(value = MagicData.class, remap = false)
 public class ManaMixin {
     @WrapMethod(method = "getMana")
     private float wrapMana(Operation<Float> original) {
