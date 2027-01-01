@@ -9,7 +9,10 @@ import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(value = ServerPlayerEvents.class, remap = false)
 public class DamageMixin {
-    @WrapWithCondition(method = "onLivingTakeDamage", at = @At(value = "INVOKE", target = "Lio/redspace/ironsspellbooks/api/util/Utils;serverSideCancelCast(Lnet/minecraft/server/level/ServerPlayer;)V"))
+    @WrapWithCondition(
+            method = "onLivingIncomingDamage(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V",
+            at = @At(value = "INVOKE", target = "Lio/redspace/ironsspellbooks/api/util/Utils;serverSideCancelCast(Lnet/minecraft/server/level/ServerPlayer;)V")
+    )
     private static boolean wrapCancel(ServerPlayer serverPlayer) {
         return !TweaksConfig.PREVENT_DAMAGE_CAST_CANCEL.get();
     }
