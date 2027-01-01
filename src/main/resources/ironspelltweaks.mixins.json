@@ -1,17 +1,17 @@
 {
-    "required": true,
-    "package": "com.xm666.ironspelltweaks.mixin",
-    "compatibilityLevel": "JAVA_17",
-"refmap": "ironspelltweaks.refmap.json",
-    "mixins": [
-        "DamageMixin",
-        "ManaMixin",
-        "SpellMixin"
-    ],
-    "injectors": {
-        "defaultRequire": 1
-    },
-    "overwrites": {
-        "requireAnnotations": true
-    }
+  "required": true,
+  "package": "com.xm666.ironspelltweaks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "ironspelltweaks.refmap.json",
+  "mixins": [
+    "DamageMixin",
+    "ManaMixin",
+    "SpellMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
 }
